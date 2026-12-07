@@ -3,8 +3,16 @@
     "name": "Ryause Official Profiles",
     "client": "Ryause b1",
     "mc": "1.8.9",
-    "updated": "2026-11-24",
+    "updated": "2026-12-07",
     "profiles": [
+        {
+            "file": "LuckyViEn",
+            "title": "LuckyViEn",
+            "author": "LuckyViEn",
+            "description": "LuckyVN blatant, banable if use scaffold or killaura too \"insane\" :v ",
+            "mc": "1.8.9",
+            "sha1": "7d9a38ca728837453479c3724be6048cb6df64c1"
+        },
         {
             "file": "Closest",
             "title": "Closest",
